@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pyjwt
+bcrypt
+anthropic
+sqlite-vec
+sentence-transformers
+pytest
+httpx
